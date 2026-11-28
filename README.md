@@ -7,7 +7,7 @@
 
 > Kamerayı aç, yüzün yeşil bir kutuya girsin, üstünde de adın yazsın. 🟩
 
-Kameradan ya da bir resimden gelen görüntüde yüzleri **Haar Cascade** ile buluyor, benim oluşturduğum küçük yerel örnek kümesiyle **LBPH** modelini eğitip kimin yüzü olduğunu tahmin ediyor. Bilgisayarlı görüye ilk ciddi adımım oldu. YMH 219 Nesne Tabanlı Programlama dersi için geliştirdim.
+Kameradan ya da bir resimden gelen görüntüde yüzleri **Haar Cascade** ile buluyor, kullanıcının oluşturduğu küçük yerel örnek kümesiyle **LBPH** modelini eğitip kimin yüzü olduğunu tahmin ediyor. YMH 219 Nesne Tabanlı Programlama dersi için **Claude (yapay zekâ) ile birlikte** geliştirdim.
 
 ![Yüz tanıma](screenshots/tanima.png)
 
@@ -39,7 +39,7 @@ flowchart LR
     G -- Hayır --> I[❓ Bilinmiyor]
 ```
 
-**Güven skoru nasıl okunur?** LBPH bir *mesafe* döndürüyor: **küçük sayı = güçlü eşleşme.** 80'in üstündeki sonuçları "Bilinmiyor" sayıyorum.
+**Güven skoru nasıl okunur?** LBPH bir *mesafe* döndürüyor: **küçük sayı = güçlü eşleşme.** 80'in üstündeki sonuçlar "Bilinmiyor" sayılıyor.
 
 ## 🧑‍🏫 Kendi modelini eğit
 
@@ -58,7 +58,7 @@ flowchart LR
 | `YuzTanima` | Örnek kaydetme, klasörden LBPH eğitimi, etiket ve mesafe tahmini |
 | `Form1` | Kamera döngüsü (`Timer`), çizim, eğitim ekranı |
 
-OpenCV'nin kendi yazı fontu Türkçe karakterleri desteklemiyor (`ş` → `?`). Bu yüzden kutuları OpenCV ile, isimleri GDI+ ile çiziyorum.
+OpenCV'nin kendi yazı fontu Türkçe karakterleri desteklemiyor (`ş` → `?`). Bu yüzden kutular OpenCV ile, isimler GDI+ ile çiziliyor.
 
 ## 🚀 Çalıştır
 
